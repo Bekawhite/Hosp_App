@@ -1,0 +1,322 @@
+[
+  {
+    "topic": "HIV Transmission Prevention",
+    "question": "How is HIV transmitted?",
+    "answer": "HIV is transmitted through unprotected sexual contact, sharing needles, or from mother to child during pregnancy, delivery, or breastfeeding.",
+    "language": "en",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759865"
+  },
+  {
+    "topic": "HIV Transmission Prevention",
+    "question": "What are the ways to prevent HIV infection?",
+    "answer": "Prevent HIV by using condoms consistently, getting tested regularly, avoiding needle sharing, and considering PrEP medication.",
+    "language": "en",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759887"
+  },
+  {
+    "topic": "HIV Transmission Prevention",
+    "question": "Can HIV be spread through mosquito bites?",
+    "answer": "No, HIV cannot be spread through mosquito bites. It requires direct contact with infected bodily fluids.",
+    "language": "en",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759893"
+  },
+  {
+    "topic": "HIV Transmission Prevention",
+    "question": "How effective are condoms in preventing HIV?",
+    "answer": "When used correctly, condoms are over 99% effective in preventing HIV transmission during sexual activity.",
+    "language": "en",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759897"
+  },
+  {
+    "topic": "HIV Transmission Prevention",
+    "question": "What should I do if I think I was exposed to HIV?",
+    "answer": "Seek medical help immediately. Post-exposure prophylaxis (PEP) can prevent infection if started within 72 hours.",
+    "language": "en",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759901"
+  },
+  {
+    "topic": "HIV Transmission Prevention",
+    "question": "Is there a cure for HIV?",
+    "answer": "There is no cure for HIV, but antiretroviral therapy can control the virus and allow people to live healthy lives.",
+    "language": "en",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759915"
+  },
+  {
+    "topic": "HIV Transmission Prevention",
+    "question": "How can pregnant women prevent passing HIV to their babies?",
+    "answer": "With proper medical care and antiretroviral drugs, the risk of mother-to-child transmission can be reduced to less than 1%.",
+    "language": "en",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759920"
+  },
+  {
+    "topic": "HIV Transmission Prevention",
+    "question": "What is the difference between HIV and AIDS?",
+    "answer": "HIV is the virus that causes AIDS. AIDS is the advanced stage of HIV infection when the immune system is severely damaged.",
+    "language": "en",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759924"
+  },
+  {
+    "topic": "HIV Transmission Prevention",
+    "question": "Can I get HIV from sharing utensils?",
+    "answer": "No, HIV cannot be spread through sharing utensils, hugging, or casual contact. It requires specific transmission routes.",
+    "language": "en",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759929"
+  },
+  {
+    "topic": "HIV Transmission Prevention",
+    "question": "How soon after exposure can HIV be detected?",
+    "answer": "Most HIV tests can detect infection within 2-4 weeks after exposure, but some may take up to 3 months.",
+    "language": "en",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759933"
+  },
+  {
+    "topic": "Symptoms of Cholera",
+    "question": "What are the symptoms of cholera?",
+    "answer": "Cholera symptoms include severe watery diarrhea, vomiting, leg cramps, and dehydration. The diarrhea often looks like rice water.",
+    "language": "en",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.759939"
+  },
+  {
+    "topic": "Symptoms of Cholera",
+    "question": "How quickly do cholera symptoms appear?",
+    "answer": "Cholera symptoms can appear within a few hours to 5 days after infection, usually within 2-3 days.",
+    "language": "en",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.759943"
+  },
+  {
+    "topic": "Symptoms of Cholera",
+    "question": "What does cholera diarrhea look like?",
+    "answer": "Cholera diarrhea is typically pale, milky, and watery, often described as 'rice-water stool' due to its appearance.",
+    "language": "en",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.759947"
+  },
+  {
+    "topic": "Symptoms of Cholera",
+    "question": "Can cholera cause vomiting?",
+    "answer": "Yes, vomiting is common in cholera patients, especially in the early stages of the illness.",
+    "language": "en",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.759952"
+  },
+  {
+    "topic": "Symptoms of Cholera",
+    "question": "How dangerous is cholera?",
+    "answer": "Cholera can be life-threatening due to severe dehydration. Without treatment, mortality can be as high as 50%.",
+    "language": "en",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.759956"
+  },
+  {
+    "topic": "Symptoms of Cholera",
+    "question": "What is the first sign of cholera?",
+    "answer": "The first sign is usually sudden, painless, watery diarrhea that can quickly become severe.",
+    "language": "en",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.759961"
+  },
+  {
+    "topic": "Symptoms of Cholera",
+    "question": "Can children get cholera?",
+    "answer": "Yes, children can get cholera and are particularly vulnerable to severe dehydration.",
+    "language": "en",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.759965"
+  },
+  {
+    "topic": "Symptoms of Cholera",
+    "question": "How long do cholera symptoms last?",
+    "answer": "With proper treatment, symptoms improve within a few days. Without treatment, it can be fatal within hours.",
+    "language": "en",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.759970"
+  },
+  {
+    "topic": "Symptoms of Cholera",
+    "question": "What is the main cause of cholera?",
+    "answer": "Cholera is caused by drinking water or eating food contaminated with the bacterium Vibrio cholerae.",
+    "language": "en",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.759975"
+  },
+  {
+    "topic": "Symptoms of Cholera",
+    "question": "How can I prevent cholera?",
+    "answer": "Prevent cholera by drinking safe water, practicing good hygiene, washing hands, and eating properly cooked food.",
+    "language": "en",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.759979"
+  },
+  {
+    "topic": "Kuzuia Usambazaji wa UKIMWI",
+    "question": "Je, UKIMWI husambazaje?",
+    "answer": "UKIMWI husambazwa kwa ngono isiyo salama, kushiriki sindano, au kutoka kwa mama kwa mtoto wakati wa ujauzito, kujifungua au kunyonyesha.",
+    "language": "sw",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759986"
+  },
+  {
+    "topic": "Kuzuia Usambazaji wa UKIMWI",
+    "question": "Ni njia gani za kuzuia maambukizi ya UKIMWI?",
+    "answer": "Zuia UKIMWI kwa kutumia kondomi kila wakati, kufanya uchunguzi mara kwa mara, kuepuka kushiriki sindano, na kufikiria dawa ya PrEP.",
+    "language": "sw",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759991"
+  },
+  {
+    "topic": "Kuzuia Usambazaji wa UKIMWI",
+    "question": "Je, mbu wanaweza kusambaza UKIMWI?",
+    "answer": "Hapana, UKIMWI haiwezi kusambazwa kwa kuumwa na mbu. Inahitaji mguso wa moja kwa moja na maji ya mwilini yaliyo na virusi.",
+    "language": "sw",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.759996"
+  },
+  {
+    "topic": "Kuzuia Usambazaji wa UKIMWI",
+    "question": "Kondomu zina ufanisi gani katika kuzuia UKIMWI?",
+    "answer": "Ikitumika kwa usahihi, kondomi zina ufanisi zaidi ya 99% katika kuzuia usambazaji wa UKIMWI wakati wa shughuli za kingono.",
+    "language": "sw",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.760000"
+  },
+  {
+    "topic": "Kuzuia Usambazaji wa UKIMWI",
+    "question": "Nifanye nini nikidhani nimeathirika na UKIMWI?",
+    "answer": "Tafuta usaidizi wa matibabu haraka. Dawa ya baada ya mwathirika (PEP) inaweza kuzuia maambukizi ikiwa itaanza ndani ya masaa 72.",
+    "language": "sw",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.760005"
+  },
+  {
+    "topic": "Kuzuia Usambazaji wa UKIMWI",
+    "question": "Je, kuna tiba ya UKIMWI?",
+    "answer": "Hakuna tiba ya UKIMWI, lakini tiba ya antiretroviral inaweza kudhibiti virusi na kuwawezesha watu kuishi maisha ya afya.",
+    "language": "sw",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.760010"
+  },
+  {
+    "topic": "Kuzuia Usambazaji wa UKIMWI",
+    "question": "Wanawake wajawazito wanawezaje kuzuia kumwambukizia mtoto UKIMWI?",
+    "answer": "Kwa utunzaji sahihi wa matibabu na dawa za antiretroviral, hatari ya maambukizi kutoka kwa mama kwa mtoto inaweza kupunguzwa hadi chini ya 1%.",
+    "language": "sw",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.760015"
+  },
+  {
+    "topic": "Kuzuia Usambazaji wa UKIMWI",
+    "question": "Tofauti kati ya UKIMWI na AIDS ni ipi?",
+    "answer": "UKIMWI ni virusi vinavyosababisha AIDS. AIDS ni hatua ya juu ya maambukizi ya UKIMWI wakati mfumo wa kinga wa mwili umekatishwa vibaya.",
+    "language": "sw",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.760021"
+  },
+  {
+    "topic": "Kuzuia Usambazaji wa UKIMWI",
+    "question": "Je, naweza kupata UKIMWI kwa kushirika vyombo vya kulia?",
+    "answer": "Hapana, UKIMWI haiwezi kusambazwa kwa kushiriki vyombo vya kulia, kukumbatiana, au mguso wa kawaida. Inahitaji njia maalum za usambazaji.",
+    "language": "sw",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.760026"
+  },
+  {
+    "topic": "Kuzuia Usambazaji wa UKIMWI",
+    "question": "Baada ya muda gani UKIMWI inaweza kugunduliwa?",
+    "answer": "Vipimo vingi vya UKIMWI vinaweza kugundua maambukizi ndani ya wiki 2-4 baada ya mwathirika, lakini baadhi yanaweza kuchukua hadi miezi 3.",
+    "language": "sw",
+    "topic_id": "hiv_prevention",
+    "timestamp": "2025-09-24T07:54:52.760031"
+  },
+  {
+    "topic": "Dalili za Kipindupindu",
+    "question": "Je, ni dalili gani za kipindupindu?",
+    "answer": "Dalili za kipindupindu ni pamoja na kuharisha maji makali, kutapika, kukakamaa kwa miguu, na ukosefu wa maji mwilini. Kuharisha mara nyingi huonekana kama maji ya mchele.",
+    "language": "sw",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.760036"
+  },
+  {
+    "topic": "Dalili za Kipindupindu",
+    "question": "Dalili za kipindupindu zinaonekana haraka kiasi gani?",
+    "answer": "Dalili za kipindupindu zinaweza kuonekana ndani ya masaa machache hadi siku 5 baada ya maambukizi, kawaida ndani ya siku 2-3.",
+    "language": "sw",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.760041"
+  },
+  {
+    "topic": "Dalili za Kipindupindu",
+    "question": "Kuharisha kwa kipindupindu kunaonekanaje?",
+    "answer": "Kuharisha kwa kipindupindu kwa kawaida huwa na rangi nyeupe, maziwa, na maji, mara nyingi hufafanuliwa kama 'kinyesi cha maji ya mchele' kutokana na muonekano wake.",
+    "language": "sw",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.760046"
+  },
+  {
+    "topic": "Dalili za Kipindupindu",
+    "question": "Je, kipindupindu kinaweza kusababisha kutapika?",
+    "answer": "Ndio, kutapika kwa kawaida kwa wagonjwa wa kipindupindu, hasa katika hatua za mwanzo za ugonjwa.",
+    "language": "sw",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.760051"
+  },
+  {
+    "topic": "Dalili za Kipindupindu",
+    "question": "Kipindupindu ni hatari kiasi gani?",
+    "answer": "Kipindupindu kinaweza kuwa hatari kwa maisha kutokana na ukosefu mkubwa wa maji mwilini. Bila matibabu, vifo vinaweza kufikia hadi 50%.",
+    "language": "sw",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.760056"
+  },
+  {
+    "topic": "Dalili za Kipindupindu",
+    "question": "Ishara ya kwanza ya kipindupindu ni ipi?",
+    "answer": "Ishara ya kwanza kwa kawaida ni kuharisha maji ghafla, bila maumivu, ambayo inaweza kuwa mbaya haraka.",
+    "language": "sw",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.760060"
+  },
+  {
+    "topic": "Dalili za Kipindupindu",
+    "question": "Je, watoto wanaweza kupata kipindupindu?",
+    "answer": "Ndio, watoto wanaweza kupata kipindupindu na wana hatari hasa kwa ukosefu wa maji mwilini.",
+    "language": "sw",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.760065"
+  },
+  {
+    "topic": "Dalili za Kipindupindu",
+    "question": "Dalili za kipindupindu hudumu kwa muda gani?",
+    "answer": "Kwa matibabu sahihi, dalili huboreshika ndani ya siku chache. Bila matibabu, inaweza kuwa na hatima mbaya ndani ya masaa.",
+    "language": "sw",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.760070"
+  },
+  {
+    "topic": "Dalili za Kipindupindu",
+    "question": "Kisababishi kikuu cha kipindupindu ni nini?",
+    "answer": "Kipindupindu husababishwa na kunywa maji au kula chakula kilichochafuliwa na bakteria Vibrio cholerae.",
+    "language": "sw",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.760074"
+  },
+  {
+    "topic": "Dalili za Kipindupindu",
+    "question": "Nawezaje kuzuia kipindupindu?",
+    "answer": "Zuia kipindupindu kwa kunywa maji salama, kufuata usafi bora, kuosha mikono, na kula chakula kilichopikwa vizuri.",
+    "language": "sw",
+    "topic_id": "cholera_symptoms",
+    "timestamp": "2025-09-24T07:54:52.760079"
+  }
+]
